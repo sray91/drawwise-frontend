@@ -544,6 +544,13 @@ button { color: inherit; }
   .posts-slide-copy { display: none; }
 }
 
+/* Store badges --------------------------------------------------------------- */
+.store-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.store-badges a { display: inline-flex; line-height: 0; }
+.store-badges img { display: block; width: auto; height: 44px; }
+.hero-badges { margin-top: 20px; }
+.footer-badges { padding-bottom: 24px; }
+
 /* Footer --------------------------------------------------------------------- */
 .site-footer { padding: 50px 0 28px; color: var(--white); background: #070b09; }
 .footer-top { display: grid; grid-template-columns: 240px 1fr auto; align-items: center; gap: 45px; padding-bottom: 30px; }
