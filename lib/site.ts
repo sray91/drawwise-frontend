@@ -34,6 +34,11 @@ export const site = {
     product: (id: AppProduct, billing: "monthly" | "annual" = "annual") =>
       `${appUrl}/?product=${id}_${billing}`,
   },
+  /** Mobile app listings. */
+  stores: {
+    ios: "https://apps.apple.com/us/app/drawwise-hunt-draw-planner/id6840408207",
+    android: "https://play.google.com/store/apps/details?id=ai.drawwise.app",
+  },
   nav: [
     { href: "/#points", label: "Draw odds" },
     { href: "/#scoring", label: "Photo scoring" },

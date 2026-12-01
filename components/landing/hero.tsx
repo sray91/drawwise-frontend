@@ -1,6 +1,7 @@
 import Image from "next/image";
 import heroPoster from "@/public/landing/hero-poster.jpg";
 import { HeroVideo } from "./hero-video";
+import { StoreBadges } from "@/components/store-badges";
 import { OfferCta } from "./offer-cta";
 
 export function Hero() {
@@ -33,6 +34,7 @@ export function Hero() {
             No credit card. Your first result is free.{" "}
             <a href="#starter">See what&rsquo;s included.</a>
           </p>
+          <StoreBadges className="hero-badges" />
         </div>
       </div>
     </section>

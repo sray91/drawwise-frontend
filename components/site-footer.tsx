@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import logoOnDark from "@/public/brand/logo-on-dark.png";
+import { StoreBadges } from "./store-badges";
 import { CopyrightYear } from "./copyright-year";
 
 export function SiteFooter() {
@@ -28,6 +29,7 @@ export function SiteFooter() {
             <a href={site.app.signin}>Sign in</a>
           </div>
         </div>
+        <StoreBadges className="footer-badges" />
         <p className="footer-disclaimer">{site.disclaimer}</p>
         <div className="footer-bottom">
           <span>
